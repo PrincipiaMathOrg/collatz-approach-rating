@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+**/corpus/
+**/scratch/
+*.sqlite
+*.sqlite3
+*.zip
+*.tar.xz
+docs/tmp/handoff/
+docs/tmp/pdfs/*.png

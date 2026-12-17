@@ -1,0 +1,5 @@
+# Preserve the exact UTF-8, PDF and certificate bytes covered by the manifests.
+* -text
+*.gz binary
+*.pdf binary
+docs/index.html -diff

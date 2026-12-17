@@ -1,0 +1,2 @@
+"key","score","reason","top"
+"S46","2.85","The union of the Input walks is Strict. Without a Bridge it has first omission m and supports the least missing middle with both earlier premises required. This adds choices to S30, especially at m≡15 mod 24. At m≡7 mod 12 both new seeds and every earlier conclusion are already Inputs, and 6w+1=m. That branch still needs Buy or a uniform bridge on the surviving lifts.","1"

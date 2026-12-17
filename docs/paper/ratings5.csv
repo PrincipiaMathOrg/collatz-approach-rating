@@ -1,0 +1,3 @@
+"key","score","reason","top"
+"S41","2.75","At each odd w<v the earlier rule gives f(6w+1) from f(w) and f(3w). P052 prior/fullcheck.py and prior/PREVIOUS-CHECKED.json record 16v≤3m off m≡15 mod 24, leaving the larger 173v≤4381m bound only on that row. The 3,536 new trees give substantial all-lift coverage. No uniform construction yet excludes the remaining 34,823,243 odd classes.","1"
+"S42","2.05","D78 gives a genuine adjacent pair with common odd slope, so either fixed unguarded direction on a tail suffices. For any clock bound k the progression admits arbitrarily large x with 2^k dividing x+1. The x arm rises for k steps while x+1 halves, preventing a meeting by those clocks. A variable-clock or different transfer remains open.","2"

@@ -1,0 +1,2 @@
+"key","score","reason","top"
+"S40","2.6","All six least gaps and both trit and Catalan prefixes preserve success under one actual reaching label. PowerUnitPair.root and PowerUnitSix.signed supply the unit signs for that same label. This allows more crossings than S17. No uniform construction yet handles the added independent gaps or unbounded heights, and S30 retains the additional Buy option.","1"

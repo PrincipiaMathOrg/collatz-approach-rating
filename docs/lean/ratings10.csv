@@ -1,0 +1,2 @@
+key,score,reason
+S50,2,"First-hit counts and timeouts have adequate bounds. One fewer recorded step provably separates the positive-density hit-5 colors. The extra step permits a crossing, but there is no uniform control of a matching of still-separated physical sites on every late scale."

@@ -1,0 +1,126 @@
+﻿Source,u first,u modulus,Apply within P496 remaining classes,Verification
+P223,12655,16384,52333 only,Replayed drop 7461 and P496 incidence
+P485,0,87112285931760246646623899502532662132736,both,Replayed two forward paths and lift
+ValuationMergers,15662,32768,both,Replayed ordinary identity
+ValuationMergers,12221,16384,both,Replayed ordinary identity
+ValuationMergers,1243,32768,both,Replayed ordinary identity
+ValuationMergers,5911,32768,both,Replayed ordinary identity
+ValuationMergers,15007,16384,both,Replayed ordinary identity
+ValuationMergers,911,131072,both,Replayed ordinary identity
+ValuationMergers,62511,65536,both,Replayed ordinary identity
+ValuationMergers,371183,524288,both,Replayed ordinary identity
+ValuationMergers,620655,1048576,both,Replayed ordinary identity
+ValuationMergers,7247727,8388608,both,Replayed ordinary identity
+ValuationMergers,12787055,33554432,both,Replayed ordinary identity
+ValuationMergers,31045999,67108864,both,Replayed ordinary identity
+ValuationMergers,819567,4194304,both,Replayed ordinary identity
+ValuationMergers,21533039,33554432,both,Replayed ordinary identity
+ValuationMergers,10105199,134217728,both,Replayed ordinary identity
+ValuationMergers,16183663,33554432,both,Replayed ordinary identity
+ValuationMergers,26964335,134217728,both,Replayed ordinary identity
+ValuationMergers,641102191,1073741824,both,Replayed ordinary identity
+ValuationMergers,50360687,1073741824,both,Replayed ordinary identity
+ValuationMergers,7106927,268435456,both,Replayed ordinary identity
+ValuationMergers,436498799,1073741824,both,Replayed ordinary identity
+ValuationMergers,1232367983,2147483648,both,Replayed ordinary identity
+ValuationMergers,966029679,1073741824,both,Replayed ordinary identity
+ValuationMergers,14475882863,17179869184,both,Replayed ordinary identity
+ValuationMergers,3948179823,8589934592,both,Replayed ordinary identity
+ValuationMergers,5810450799,8589934592,both,Replayed ordinary identity
+ValuationMergers,1414820207,8589934592,both,Replayed ordinary identity
+ValuationMergers,408187247,2147483648,both,Replayed ordinary identity
+ValuationMergers,59061334383,68719476736,both,Replayed ordinary identity
+ValuationMergers,181199466863,2199023255552,both,Replayed ordinary identity
+ValuationMergers,8570881208687,8796093022208,both,Replayed ordinary identity
+ValuationMergers,2576180605295,4398046511104,both,Replayed ordinary identity
+ValuationMergers,1371442278767,4398046511104,both,Replayed ordinary identity
+ValuationMergers,3162443641199,17592186044416,both,Replayed ordinary identity
+ValuationMergers,2363579724143,140737488355328,both,Replayed ordinary identity
+ValuationMergers,267844098224495,281474976710656,both,Replayed ordinary identity
+ValuationMergers,92918670193007,140737488355328,both,Replayed ordinary identity
+ExceptionalPorts,6071343022087226046365083,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,9073397188066484313554758,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,12873745408409546108352793,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,16301996648768502200585581,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,23682642098791884771049441,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,33087995583840666651553864,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,34199979147247062205495069,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,52540719168882956813495026,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,53732362096045579005028051,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,1362501780222872938710697,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,5124584922663614804097838,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,91249323243501859297187092,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,228607548279590352058334089,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,344619913625905822512171010,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,510864174422535607894628233,523347633027360537213511521,both,Replayed both affordable port identities
+ExceptionalPorts,57912454476535292188791541,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,833703335028524405109256378,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,885369386259200896656367930,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,1033703767838480705180145745,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,1307062140795588487865400466,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,1389307405084824712791837463,1570042899082081611640534563,both,Replayed both affordable port identities
+ExceptionalPorts,127017247001867142658146,717897987691852588770249,both,Replayed both affordable port identities
+ExceptionalPorts,355123249199548964122644,717897987691852588770249,both,Replayed both affordable port identities
+ExceptionalPorts,528807919675656255886503,717897987691852588770249,both,Replayed both affordable port identities
+ExceptionalPorts,418938406193855462716998,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,583229251397230785587142,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,688340805829401275613225,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,1312320566122019082482976,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,1802112551616189849788727,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2225390428112530430170890,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2383088820394824139085550,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2458787384698735123570527,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2810739705571612569452391,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2907906978233319948238077,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,2921801211981831551787333,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,3172293868245384789503001,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,3631015303580864388339297,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,4050968445094641921125037,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,4169390925405888845037891,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,4519988875891185657303240,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,4540760430588812688430788,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,4711722169416547175113806,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,5399804322419766573368250,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,5452343580936254136138414,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,5539942049196262105241109,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,5625816520814156640973545,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,5660449090954454390429394,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,6029734034690432872546860,6461081889226673298932241,both,Replayed both affordable port identities
+ExceptionalPorts,12813355254661724111819859,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,16226862416383467186426708,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,33479553577872109299717105,58149737003040059690390169,both,Replayed both affordable port identities
+ExceptionalPorts,53550881398555348594768272,58149737003040059690390169,both,Replayed both affordable port identities
+PairedCentres,23682642098791884771049441,58149737003040059690390169,both,hosted statement
+PairedCentres,68354767456158585429740048789068,278128389443693511257285776231761,both,hosted statement
+PairedCentres,355123249199548964122644,717897987691852588770249,both,hosted statement
+PairedCentres,1795253151772223415170820418293,3433683820292512484657849089281,both,hosted statement
+PairedCentres,127017247001867142658146,717897987691852588770249,both,hosted statement
+OrdinaryTrits,2061051950012901287555439,2984497916229900331646976,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,9885318936014609402065263,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,21626093845297803461685615,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,9814841051331789101232495,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,21747542419902299209232751,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,9405618838512820622225775,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,4319505475388887048417647,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,19660731434451033671364975,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,842062284758066553713007,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,11206048374965966126477679,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,16292098502044546332127599,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,19046898115222580952854895,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,19584571722444611465277807,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,11292361152130999001575791,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,7569085763060797541740911,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,6201563284590449850085743,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,20048359800206545325945199,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,22142915027164501311254895,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,2516136364451066532884847,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,20078576407252669956387183,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,21157901626631694711026031,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,19766448261475264122614127,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,20885086818085715725021551,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,23947370002365503719633263,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,10449142013477171808727407,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,24129542864272247340953967,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,8446770962615297029468527,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,4178385678341744071307631,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"
+OrdinaryTrits,810574161304473302233455,26860481246069102984822784,both,"Replayed lower port, uses hosted upper port"

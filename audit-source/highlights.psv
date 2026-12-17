@@ -1,0 +1,55 @@
+First failures|Configurations without any licensed crossing|E(M,H)<1 for arbitrarily large M and some H≥32768M|Count arithmetic tuples under one genuine reach-one label. With a Sparse witness use H≥1769481M and the original cheaper calls.|D73 D76
+First failures|Unresolved comparisons at the Guarded rank|0 across the whole original 40-cell cover|Keep all original guards. Prove that the tracker exhausts its formal domain. Unified and Upper have further obligations.|P-R01 P-R02 P-R03
+First failures|Strict minimax walk on one left ray|p_k(d,9d−1)<8d|One fixed k for every u>0 with 27∤u and d=L(3^k u). The direct edge attains only equality.|P-X01
+First failures|Growth on m=972k+67|27·196609·Tᵗ(m)≤4m+2|Some t for each k beyond a verified base. Requires the paper’s 341,002-class predecessor cover.|P-R15
+First failures|First failed ray-29 index t|t<108593741014|Also supply the complete interval 0<n<2^71. A finite search at the latter scale alone does not prove the upper bound on t.|L-addae9c6d2d
+First failures|Number of one-bits in a ray-29 completion model|<M|Every such model. First establish success for all indices i<M on this same ray.|L-b20c11ec2b8
+First failures|Number of possible gap sizes|≤42 on ray 29 or ≤272 on the separate terminal sequence|Bound the palette for every completion model of the respective sequence. Keep the two definitions separate.|L-01e143e8450 L-4012c1a82e4
+First failures|Ray-29 misses of special last-odd states|m²⁵ L(X,H)²⁵<X²¹|For every m≥1 find X≥m and H≥1. Inspect the first X starts and the first H positions for (4ᵏ−1)/3 with k≥2.|D47
+Affine forms|Exception count on one unguarded request class|≤2ᵏ/(ln 2ᵏ)^B eventually|Take the supplied exponent B and the same orientation in every octave. The 18,796 nonidentity requests qualify even after odd-modulus refinement.|D65 D63 P-D04
+Affine forms|Oriented failure fraction d_k on one affine pair|Σ d_k/√k finite|A fixed pair with distinct normalized forms and a fixed orientation. Applies to 2828. Decay k^(−1/2−δ) with δ>0 suffices on the paper argument.|D35 D66 P-D03
+Affine forms|Failure fraction on a subsequence|liminf √k d_k=0|Includes 2828 under the stronger distribution laws. For 27t+1 and 81t+2 there is a separate survivor-filtered version.|D67 D36
+Affine forms|Disagreements of f(27t+1) and f(54t+1) through X|O(X^(1−ε))|Some fixed ε>0. The older o(X^(5/6)) is stronger than necessary for the cited Lean implication.|L-c87c9f0069b D37
+Affine forms|Losses across adjacent parameters on one progression|o(2ʲ/√j) on a subsequence|Only losses where the first reaches by J_j and the next misses that date. The same J_j≥5j throughout the interval.|L027 P-D09
+Affine forms|Harmonic mass of failed odd centers after a successful block|Σ1/n finite|Fix w≥0. Include n>w with [n−w,n+w+1] successful and 2n+1 failing.|P-L18
+Affine forms|Errors of one automatic predictor on one progression|o(X^(21/25))|Eventual basin labels on the first X indices of one fixed positive progression. Base 2 or 3.|D46
+Distribution|Failure count on one fixed positive progression|liminf S(X)/X^0.84=0|Use the power lower bound. With the additional positive-density theorem, liminf S(X)/X=0 suffices.|P-Y09 P-Y10
+Distribution|Variance of true success bits on a dyadic shell|liminf p_k(1−p_k)=0|Here p_k is over (2ᵏ,2^(k+1)]. Use the source predecessor and density assumptions.|P-L19
+Distribution|Fraction of inputs with many odd steps|liminf fraction=0|Through Y count inputs with at least 13h/25 odd departures at h=6⌊log₂Y⌋.|L-3796a9a06f2
+Distribution|Ordinary-map tilted sum|liminf of the full sum=0|Include every positive x in Σ(x+2^(20t−57k_t(x)))^(−2), with k_t the ordinary odd count.|P-D14 L-e943b4a1d4c L-f14b95f821c
+Distribution|Longest first-arrival time among n≤Y|liminf max τ(n)/log₂ Y finite|Permanent nonarrivals have time ∞. This is much stronger than excluding a few exceptionally late arrivals.|P-X11
+Central clock|Probability of an odd state|liminf ≤1/2|Uniform 1≤x≤X. Observe after ⌊2 log₂X/(2−log₂3)⌋ shortcuts. Continue around 1↔2.|D19
+Central clock|Sum of two consecutive odd probabilities|liminf ≤1|Use the same uniform population and the central clock and its next step.|D20
+Central clock|Collision probability for two independent inputs|limsup ≥1/8|Independent uniform inputs from 1 through 2ᴺ at ⌊2N/(2−log₂3)⌋ shortcuts. Keep the dynamics running.|D16 P-O04
+Central clock|r-th moment Σ p_y^r of the output law|limsup ≥2^(1−2r)|One fixed r>1, same central-clock population as the collision test. Requires the paper law for the corresponding moment.|D17
+Central clock|Fraction congruent to 3 mod 4|liminf ≤1/8|Uniform 1 through 2ᴺ at the central date. The related octave version uses three specified residues mod 8 and 3/16.|D30 D31
+Catalan transfer|Drop (Vₙ−Vₙ₊₁)/Eₙ in weighted energy|limsup ≥0.2540387945|A drop ≥0.255 infinitely often is a simpler sufficient goal under the sharper paper ceiling. The cycle-only condition is strictly above −1/2.|D01 P-C02 D04
+Catalan transfer|Unweighted energy or weighted energy|liminf nEₙ=0 or liminf Vₙ=0|Either condition on its own. Use the killed transfer with incoming masses added before squaring.|D02 D03
+Catalan transfer|Harmonic sum of the Catalan representatives|liminf √(πn) Σ 1/x_w ≤(ln 3)/4|Realize the parity words 1w1 with w balanced and all prefixes legal. The cut-down version uses the stated smaller domain and a little-oh bound.|D06 D07
+Inverse table|Largest harmonic arrival row|liminf Bₙ(⌊7n/4⌋)=0|Rows are odd y with 1<y≤3ⁿ. The clock caps the sum of odd gaps. A fixed larger-than-log₂(10/3) ratio also works in the stated range.|D08 D09 P-A01
+Inverse table|Total of largest ⌊tn⌋ harmonic rows|liminf of total divided by n=0|One fixed t>0. Use the later deadline 2n−⌈n^(2/3)⌉. The cutoff and the normalization must change together.|D12
+Inverse table|Maximum positive growth of an uncapped harmonic row|liminf sup_y (Aₙ₊₁(y)−Aₙ(y))≤0|Take all odd y>1. Uniform convergence of the absolute differences would suffice.|P-A02
+Inverse table|Harmonic arrivals in the balanced column at 1|limsup √(π/n) Σ 1/x ≥ ln(4/3)/2|Uⁿx=1 and sₙ=2n, including repeat visits. For first visits only the multiplier is √(4πn).|D14 D15
+Two branches|Smaller population at a common minimum|liminf M_j/2ʲ=0|Maximize min(U,V) after enforcing both independent populations, last odd entries and future-minimum tests. The sum-of-products variant divides by 4ʲ.|P-A13 P-A12 D32
+Two branches|Synchronized first entrances|liminf j max min(N⁺ᵁ,N⁺ⱽ)/2ʲ=0|For ballot paths use the factor j. Without ballot restrictions use √j, keeping the other synchronized clocks.|D33 D34
+Angular and modular|Permanent E₈ angular L¹ norm|O(X^(2−δ)), δ>0|One unbounded sequence, permanent full mark. Earlier scale versions and the finite mark require their own conditions.|P-E08 P-E04
+Angular and modular|E₈ half-root defect at a first failure N|≤N³/100|Use the indicated half-root and scale 1/N. If only asymptotic, give an effective threshold and a verified finite base.|P-E10
+Angular and modular|Full weighted deficit D_H(I)|<1/256|For arbitrarily large I choose finite H. A fixed positive tolerance works in this test because of the particular normalization and lower obstruction.|P-I01
+Angular and modular|Full weighted deficit with power allowance|O(I^0.86228)|For an unbounded sequence and suitable finite deadlines. The paper obstruction has exponent about 0.86228291. With positive predecessor density, o(I) suffices.|P-Y01 P-Y32
+Angular and modular|Weighted unarrived mass ratio|W_H(2I)/W_H(I)≥2+ε|Fixed ε>0 for unbounded I and a common finite H at both scales. The window version uses a different threshold.|P-I07 P-I06
+Angular and modular|Restricted 37 mod 96 deficit|O(I^0.88075)|On unbounded I with finite deadlines in the specified window and mask. There is also a fixed-deadline one-half criterion.|P-I09 P-I11
+Angular and modular|Top eigenvalue of the arrived matrix|lim λ₁=ζ(4)/140|Use the exact H-dependent finite matrix on S_H. Show the lower bound reaches the edge.|P-I12
+Original buyer products|Logarithm of the lifted product|liminf (−ln V(e^(−t)))/(ln(1/t))²<1/(2 ln 4)|t↓0. Use one full original failure mask. One remaining failed buyer forces at least this coefficient.|D54 D50
+Original buyer products|Ratio U(r³)/U(r)|liminf <3|r↑1. A single failure produces limiting ratio three. Another test uses the imaginary derivative K with threshold one.|D56 D55
+Original buyer products|Cut capacity in a finite graph|minimum cut >2/(⌊R/9⌋+1)|Use the prescribed capacities and an appropriate finite R separately for every actual caller on a single route.|P-Y12
+Earlier criteria|Integer count of strict descent survivors|<1 along unbounded cutoffs L|Cover all 1<n<2ᴸ with a suitable finite deadline K. An exponentially small fraction alone can leave survivors.|H19 H18
+Earlier criteria|Odd-step mean valuation|limsup A_j/j > log₂(3+1/B)|For each fixed odd n>1 with the base below B>1 already established. At B=5 the threshold is log₂(16/5).|H23
+Earlier criteria|Frequency of odd residues 1 and 5 mod 8|limsup (p₁+2p₅)>log₂((3+1/B)/2)|The same verified base. No common subsequence across different starting values is required.|H36
+First failures|Missing middle at an odd w, f(w)=f(3w)=1 and f(6w+1)=0|Zero least witnesses on 34,823,243 odd classes. For m≡15 mod 24 use 173w≤4381m. Otherwise 16w≤3m.|Use m≤6w+1. On m≡7 mod 12 take w=(m−1)/6 exactly. For 27 mod 96 improve to w≤(3m−1)/16.|P-Z01 P-Z02 D80 D82
+First failures|Open binary blocks on the fixed P041 table|1,452 blocks down to zero. Two products total 177,130,623 classes modulo 18,345,885,696.|Every lift. An ordinary meeting of a positive smaller y with any of m, 2m+1, 3m+1, 3m+2 suffices at that m.|D83 D84 D85
+First failures|Joint configurations with a least missing middle|Zero survivors for arbitrarily large M at some finite H≥32768M|For odd a below the least w add 6a+1 only on success of both a and 3a. Apply ordinary closure and all other prior arrows as well.|D81 D73
+Sparse|Count of genuine callback failures F_s|F_s(196609X−1)<1 for arbitrarily large X|Same original Sparse rank. Each failure is allowed its own invariant label and strict prior.|D88 D89
+Sparse|Radial sum over genuine Sparse failures|liminf H(r)<1 as r increases to 1|Each failure adds r^b to H. Merely having H(r)<1 at each r is insufficient.|D90
+Sparse|Finite signed sum of bounded-time discrepancies|liminf 3^(−N) ∣Σ_{j<N}3^(N−1−j)c_j(N)∣=0|Take time N on both arms of each positive Sparse band address b=10+144j. Use digit zero outside the support.|D95 D93
+Original price|Size of two positive endpoints compared with the caller’s rank|A·196609·max(x,y)≤W(b), or the stronger 2^2131·max(x,y)≤W(b)|Use ordinary steps or paths with strictly earlier prices. Endpoints can differ. Preserve every side obligation of the original reduction.|D100 LF-1354bc52f51
+First failures|Unconnected candidate middles E_A(H)|<1 for some finite H per retained cut A without Buy|Use the D108 path rules and earlier two-premise calls on the same predicate.|D109 D108

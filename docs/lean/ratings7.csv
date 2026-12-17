@@ -1,0 +1,3 @@
+key,score,reason,top
+S44,1.25,"P827 bounds a weighted sum of active Sparse buyers. A single active buyer satisfies every convergence bound reported there, as does any finite set. P829 also shows the single-prefix ballot order is sharp. Eliminating the last buyer needs a genuine separation argument or an independent lower bound from one failure.",1
+S45,1,"The support forces a fixed translation multiplier different from the proposed weight-two factor. A nonzero leading coefficient outweighs the entire tail. The equality encodes all actual-label comparisons, with no independent symmetry yet supplied to force it.",2

@@ -1,0 +1,4 @@
+key,score,reason
+S47,1.75,"On the 24t+7 branch this is R(m−2)→R(m) on every retained lift. The table identifies a smaller representative, but without a least-failure assumption there is no licence to use other smaller labels. The two exceptional rows need their actual clocks."
+S48,2.25,"The transfer preserves type under sublinear lag and admits exact finite-state examples. Even arbitrary mixed runs of ones and twos have no known uniform construction. Integrality of every update and control of the same lag sequence must be achieved together."
+S49,2.25,"The first-true choice and replacement rows remove genuine bad prefixes while retaining the earlier false labels. The same certificates fail at four odds in 17 or five in 18, and no iteration pays the directed implication at arbitrary surviving occurrences."

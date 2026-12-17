@@ -1,0 +1,2 @@
+"key","score","reason"
+"S50","1.45","The 1/8 merger family and shell relays are concrete. At h* the extra step permits the 5→8 crossing blocked at h*−1. Neither that crossing nor the timeout estimate bounds the physical sites needed to cover all remaining pairs, even pairs with equal labels. No power saving on those sites is known."

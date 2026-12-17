@@ -1,0 +1,31 @@
+{
+  "read": {
+    "notes": 24992,
+    "chat": 89459,
+    "parts": 7156,
+    "assignments": 3270,
+    "tasks": 1282
+  },
+  "body_or_goal": {
+    "notes": 24992,
+    "chat": 89459,
+    "parts": 1305,
+    "assignments": 3270
+  },
+  "selected_by_first_occurrence": {
+    "notes": 12546,
+    "chat": 20191,
+    "parts": 784,
+    "assignments": 2584
+  },
+  "nonexclusive_signals": {
+    "full wording": 21190,
+    "check scope": 11760,
+    "one step": 5576,
+    "Lean reference": 16267,
+    "bound cue": 3592,
+    "cited": 69,
+    "title cue": 1582
+  },
+  "curated_keys_missing_from_text": []
+}
